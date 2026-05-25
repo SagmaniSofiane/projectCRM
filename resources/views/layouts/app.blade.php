@@ -402,7 +402,7 @@
         <div class="logo-container">
             <a href="{{ route('dashboard') }}" class="logo">
                 <i class="fas fa-bolt"></i>
-                <span class="logo-text">CRM DevoSoft</span>
+                <span class="logo-text">SOGMA</span>
             </a>
         </div>
 
@@ -554,7 +554,7 @@
         </div>
         @else
         <div class="page-header">
-           
+
         </div>
         @endif
 

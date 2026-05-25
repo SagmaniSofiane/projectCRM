@@ -61,7 +61,7 @@
         .company-logo {
             width: 70px;
             height: 70px;
-        
+
             border-radius: 12px;
             display: flex;
             align-items: center;
@@ -368,7 +368,7 @@
                             <div class="brand-content">
                                 <div class="company-logo">
                                       <img src="/public/img/Picture1.png" alt="">
-                               <h2 style="margin-left:300px;font-size:50px; color:white">DevoSoft</h2>
+                               <h2 style="margin-left:300px;font-size:50px; color:white">SOGMA </h2>
                                 </div>
                                 <h1 class="brand-title">Customer Relationship Management</h1>
                                 <p class="brand-description">
@@ -379,7 +379,7 @@
                                         "Cette plateforme a changé notre façon de travailler. La qualité de notre travail s’est considérablement améliorée depuis la mise en œuvre de ce programme."
                                     </p>
                                     <p class="testimonial-author">
-                                        - Hicham Rguina, Directrice des Opérations
+
                                     </p>
                                 </div>
                             </div>

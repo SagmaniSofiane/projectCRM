@@ -4,29 +4,23 @@ namespace Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 
-/**
- * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Employee>
- */
 class EmployeeFactory extends Factory
 {
-    /**
-     * Define the model's default state.
-     *
-     * @return array<string, mixed>
-     */
     public function definition(): array
     {
+        $faker = \Faker\Factory::create('fr_FR'); // 🇲🇦 maroc en français
+
         return [
-            'prenom' => $this->faker->firstName(),
-            'nom' => $this->faker->lastName(),
-            'email' => $this->faker->unique()->safeEmail(),
-            'address' => $this->faker->address(),
-            'cin' => $this->faker->unique()->numerify('CIN-######'),
-            'age' => $this->faker->numberBetween(18, 65),
-            'phone' => $this->faker->phoneNumber(),
+            'prenom' => $faker->firstName(),
+            'nom' => $faker->lastName(),
+            'email' => $faker->unique()->safeEmail(),
+            'address' => $faker->address(),
+            'cin' => $faker->unique()->numerify('CIN-######'),
+            'age' => $faker->numberBetween(18, 65),
+            'phone' => $faker->phoneNumber(),
             'department_id' => null,
-            'position' => $this->faker->word(),
-           "date_d'embauche"=> $this->faker->date(),
+            'position' => $faker->jobTitle(),
+            "date_d'embauche"=> $faker->date(),
         ];
     }
 }

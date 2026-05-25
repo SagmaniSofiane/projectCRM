@@ -38,7 +38,7 @@ class SalaryController extends Controller
     return view('salaries.index', compact('salaries', 'averageSalary', 'maxSalary', 'minSalary'));
 }
 
-   
+
     /**
      * Display the specified resource.
      */
@@ -141,3 +141,4 @@ public function store(Request $request)
 
 
 }
+?>
